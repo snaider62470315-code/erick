@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hábitos Gadzhi | Templanza Digital</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Ionicons for icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="logo-icon">
+                    <ion-icon name="scale-outline"></ion-icon>
+                </div>
+                <div class="brand-text">
+                    <h1>TEMPLANZA</h1>
+                    <span>DIGITAL</span>
+                </div>
+            </div>
+
+            <nav class="nav-menu">
+                <button class="nav-item active" data-tab="metas">
+                    <ion-icon name="trophy-outline"></ion-icon>
+                    <span>Metas Anuales</span>
+                </button>
+                <button class="nav-item" data-tab="tracker">
+                    <ion-icon name="grid-outline"></ion-icon>
+                    <span>Tracker de Hábitos</span>
+                </button>
+                <button class="nav-item" data-tab="dashboard">
+                    <ion-icon name="stats-chart-outline"></ion-icon>
+                    <span>Dashboard</span>
+                </button>
+            </nav>
+
+            <div class="user-profile">
+                <div class="avatar">IG</div>
+                <div class="user-info">
+                    <span class="name">Iman Gadzhi</span>
+                    <span class="status">Mode: Monk</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-bar">
+                <div class="date-display">
+                    <span id="current-date">Domingo, 8 Febrero 2026</span>
+                </div>
+                <div class="actions">
+                    <button class="icon-btn"><ion-icon name="notifications-outline"></ion-icon></button>
+                    <button class="icon-btn"><ion-icon name="settings-outline"></ion-icon></button>
+                </div>
+            </header>
+
+            <!-- Views -->
+            
+            <!-- VIEW: Metas Anuales -->
+            <section id="metas" class="view-section active">
+                <h2 class="section-title">Metas Anuales 2026</h2>
+                <div class="goals-grid">
+                    <!-- Fitness -->
+                    <div class="goal-card">
+                        <div class="card-header">
+                            <ion-icon name="barbell-outline"></ion-icon>
+                            <h3>Fitness</h3>
+                        </div>
+                        <ul class="goal-list">
+                            <li><input type="checkbox"> <span>Tener un buen físico</span></li>
+                            <li><input type="checkbox"> <span>Mejorar en el basket</span></li>
+                            <li><input type="checkbox"> <span>Correr 10k sub 50min</span></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Superación Personal -->
+                    <div class="goal-card">
+                        <div class="card-header">
+                            <ion-icon name="school-outline"></ion-icon>
+                            <h3>Superación Personal</h3>
+                        </div>
+                        <ul class="goal-list">
+                            <li><input type="checkbox"> <span>Aprender Inglés C1</span></li>
+                            <li><input type="checkbox"> <span>Crear 3 aplicaciones SAAS</span></li>
+                            <li><input type="checkbox"> <span>Leer 12 libros de negocios</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Finanzas -->
+                    <div class="goal-card">
+                        <div class="card-header">
+                            <ion-icon name="cash-outline"></ion-icon>
+                            <h3>Finanzas</h3>
+                        </div>
+                        <ul class="goal-list">
+                            <li><input type="checkbox"> <span>Cerrar año con $10k/mes</span></li>
+                            <li><input type="checkbox"> <span>Inversión en portafolio 20%</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Relaciones -->
+                    <div class="goal-card">
+                        <div class="card-header">
+                            <ion-icon name="heart-outline"></ion-icon>
+                            <h3>Relaciones</h3>
+                        </div>
+                        <ul class="goal-list">
+                            <li><input type="checkbox"> <span>Networking semanal</span></li>
+                            <li><input type="checkbox"> <span>Cena familiar domingo</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- VIEW: Tracker -->
+            <section id="tracker" class="view-section hidden">
+                <h2 class="section-title">Matriz de Hábitos</h2>
+                <div class="table-container">
+                    <table class="habit-table">
+                        <thead>
+                            <tr>
+                                <th>Área</th>
+                                <th>Objetivos</th>
+                                <th>Hábitos Diarios</th>
+                                <th>Hábitos Semanales</th>
+                                <th>Hábitos Mensuales</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Row 1 -->
+                            <tr>
+                                <td class="area-cell"><span class="tag fitness">Fitness</span></td>
+                                <td>
+                                    <ul class="check-list">
+                                        <li><input type="checkbox" checked> Buen físico</li>
+                                        <li><input type="checkbox"> Mejorar basket</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <ul class="simple-list">
+                                        <li>Ejercicio diario</li>
+                                        <li>Dormir temprano</li>
+                                        <li>Comer a mis horas</li>
+                                    </ul>
+                                </td>
+                                <td>Evitar alcohol, Basket 4x/semana</td>
+                                <td>Medición corporal</td>
+                            </tr>
+                            <!-- Row 2 -->
+                            <tr>
+                                <td class="area-cell"><span class="tag finance">Finanzas</span></td>
+                                <td>
+                                    <ul class="check-list">
+                                        <li><input type="checkbox"> App lista</li>
+                                        <li><input type="checkbox"> Buscar usuarios</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <ul class="simple-list">
+                                        <li>Planificar pasos</li>
+                                        <li>Estudiar mercado</li>
+                                    </ul>
+                                </td>
+                                <td>Revisión financiera semanal</td>
+                                <td>Cierre de mes contable</td>
+                            </tr>
+                            <!-- Row 3 -->
+                            <tr>
+                                <td class="area-cell"><span class="tag work">Trabajo</span></td>
+                                <td>
+                                    <ul class="check-list">
+                                        <li><input type="checkbox"> Lanzar primera app</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <ul class="simple-list">
+                                        <li>Deep Work 4h</li>
+                                        <li>Zero Inbox</li>
+                                    </ul>
+                                </td>
+                                <td>Reunión equipo</td>
+                                <td>Planificación trimestral</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- VIEW: Dashboard -->
+            <section id="dashboard" class="view-section hidden">
+                <div class="dashboard-header">
+                    <div class="month-selector">
+                        <button class="arrow-btn"><ion-icon name="chevron-back-outline"></ion-icon></button>
+                        <h2>ENERO</h2>
+                        <button class="arrow-btn"><ion-icon name="chevron-forward-outline"></ion-icon></button>
+                    </div>
+                    <div class="main-progress">
+                        <div class="progress-info">
+                            <span class="label">Tu progreso mensual</span>
+                            <span class="percent">64%</span>
+                        </div>
+                        <div class="progress-bar-bg">
+                            <div class="progress-bar-fill" style="width: 64%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Daily Habits Tracker Grid -->
+                    <div class="daily-matrix-card">
+                        <h3>Registro Diario</h3>
+                        <div class="matrix-scroll">
+                            <div class="matrix-header">
+                                <span>Habito</span>
+                                <!-- Generated by JS for days 1-31 -->
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                                <span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                            </div>
+                            <!-- Rows generated mostly by JS logic or static for demo -->
+                            <div class="matrix-row">
+                                <span class="row-label">No Fap</span>
+                                <div class="checks">
+                                    <input type="checkbox" checked><input type="checkbox" checked><input type="checkbox"><input type="checkbox" checked><input type="checkbox" checked>
+                                    <input type="checkbox" checked><input type="checkbox"><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox">
+                                </div>
+                            </div>
+                            <div class="matrix-row">
+                                <span class="row-label">Meditar 10m</span>
+                                <div class="checks">
+                                    <input type="checkbox" checked><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox"><input type="checkbox" checked>
+                                    <input type="checkbox"><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox">
+                                </div>
+                            </div>
+                            <div class="matrix-row">
+                                <span class="row-label">Leer 20p</span>
+                                <div class="checks">
+                                    <input type="checkbox"><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox" checked><input type="checkbox">
+                                    <input type="checkbox" checked><input type="checkbox" checked><input type="checkbox"><input type="checkbox" checked><input type="checkbox" checked>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stats -->
+                    <div class="stats-column">
+                        <div class="stat-card streak">
+                            <h4>Racha Actual</h4>
+                            <div class="streak-count">
+                                <ion-icon name="flame"></ion-icon>
+                                <span>12 Días</span>
+                            </div>
+                            <p class="subtitle">Record: 24 Días</p>
+                        </div>
+
+                        <div class="stat-card notes-card">
+                            <h4>Notas Rápidas</h4>
+                            <textarea placeholder="Escribe tus pensamientos..."></textarea>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
